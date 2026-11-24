@@ -14,10 +14,10 @@ I focus on building intelligent, domain-specific applications that enhance relia
 ---
 
 ## ⚡ Skills & Expertise  
-- **Programming**: Python, C, R, HTML, CSS, JavaScript, TypeScript.
+- **Programming**: Python
 - **AI/ML**: TensorFlow, PyTorch, Hugging Face, LangChain, LangFlow, LangGraphs.  
-- **Generative AI**: RAG Frameworks, LLM Integration, Prompt Engineering, Agentic Workflows, Google ADK. 
-- **Automotive Domain**: Functional Safety (ISO 26262), FMEA/HARA, Automotive security (ISO 21434)  
+- **Generative AI**: RAG Frameworks, LLM Integration, Prompt Engineering, Agentic Workflows, Google ADK,MCP,Agentic AI. 
+- **Automotive Domain**: Functional Safety (ISO 26262), FMEA/HARA, Automotive security (ISO 21434)  , Diag, SDLC V Cycle
 - **Other Tools**: Git/GitHub, Azure AI, Streamlit, FastAPI, Docker  
 
 ---
