@@ -1,6 +1,6 @@
 # 👩‍💻 Swetha Panthagani  
 
-Hi there! 👋 I’m **Swetha Panthagani**, an **AI & Generative AI Engineer** with **2+ years of experience** in the **Automotive Industry**, specializing in **safety and security solutions**.  
+Hi there! 👋 I’m **Swetha Panthagani**, an **AI & Generative AI Engineer** with **3+ years of experience** in the **Automotive Industry**, specializing in **safety and security solutions**.  
 I focus on building intelligent, domain-specific applications that enhance reliability, compliance, and innovation within the automotive ecosystem.  
 
 ---
